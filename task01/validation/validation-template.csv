@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,PASS: all 24 rows valid; 3 components and 2 environments found,"PASS: 24 rows valid; storage 10, network 7, compute 7; preview 13, local 11",pass,validation/logs/t01_normal.log
+T02,Missing or empty input,Error reported (no data rows); not treated as success; exit code 1,ERROR: no data rows (empty input); exit code 1,pass,validation/logs/t02_empty.log
+T03,Constraint violation,Row with component=database and requests=-5 is rejected; exit code 1,"FAIL: 2 problems on line 26 (bad component, negative requests); exit code 1",pass,validation/logs/t03_violation.log

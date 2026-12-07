@@ -1,0 +1,5 @@
+$ python3 validate.py validation/test_inputs/t03_violation.csv
+FAIL: 2 problem(s) in 25 rows
+  - line 26: component 'database' not in ['compute', 'network', 'storage']
+  - line 26: requests=-5 violates constraint
+exit code: 1

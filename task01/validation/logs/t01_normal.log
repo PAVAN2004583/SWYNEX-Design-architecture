@@ -1,0 +1,5 @@
+$ python3 validate.py validation/test_inputs/t01_normal.csv
+PASS: 24 rows valid
+components: {'storage': 10, 'network': 7, 'compute': 7}
+environments: {'preview': 13, 'local': 11}
+exit code: 0
